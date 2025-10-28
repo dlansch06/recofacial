@@ -83,8 +83,6 @@ def predecir_cara(model: SVC, X_test: np.ndarray, y_test: np.ndarray, target_nam
 
 if __name__ == "__main__":
     
-    print(" 🎬 Proyecto de Reconocimiento Facial de Cantantes")
-    print(" Cargando dataset de cantantes desde el directorio 'cantantes_dataset'...")
     X, y, target_names, img_shape = cargar_dataset_cantantes()
 
     if len(X) == 0:
